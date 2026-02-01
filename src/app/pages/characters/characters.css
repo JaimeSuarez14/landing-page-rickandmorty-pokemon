@@ -1,0 +1,57 @@
+#Characters {
+  margin-top: 5%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap:60px;
+}
+
+.icon-card {
+  height: 200px;
+  border-radius: 50%;
+}
+
+.cards-container {
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  gap: 15px;
+  border-radius: 15px;
+  width: 320px;
+  background-color: var(--blue-color);
+}
+
+.title-card {
+  font-family: 'BryndanWrite';
+}
+
+.status-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon-circle-green {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background-color: var( --green-primary-color);
+}
+
+.icon-circle-red{
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background-color: red;
+}

@@ -1,0 +1,32 @@
+#About {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  height: auto;
+  gap: 40px;
+}
+
+.text-container {
+  width: 60%;
+  max-width: 800px;
+}
+
+.text-container p{
+  text-align: center;
+  font-size: 25px;
+
+}
+
+.img-about-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+
+}
+
+.img-about-container img {
+  width: 100%;
+  margin: 10px 150px ;
+}

@@ -1,0 +1,17 @@
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+
+.links-container {
+  display: flex;
+  align-items: center;
+  gap:25px;
+}
+
+.links-container a{
+  color: white;
+  text-decoration: none;
+}

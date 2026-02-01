@@ -1,0 +1,25 @@
+#Hero {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+.title-hero{
+  text-align: center;
+  font-size: 45px;
+}
+
+.button-join-container{
+  display: flex;
+  justify-content: center;
+}
+.img-hero-container{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.img-hero-container img{
+  height: 400px;
+  padding: 10px;
+}

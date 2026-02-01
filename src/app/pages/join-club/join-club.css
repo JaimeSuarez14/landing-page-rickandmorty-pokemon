@@ -1,0 +1,81 @@
+#JoinClub {
+  margin-top: 10px;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 70px ;
+  padding: 0 5%;
+}
+
+.info-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  width: 600px;
+}
+
+.title-form {
+  font-family: 'BryndanWrite', Arial, Helvetica, sans-serif;
+  font-weight: normal;
+  font-size: 40px;
+
+}
+
+.form-card-container {
+  background-color: var(--green-primary-color);
+  color: black;
+  width: 600px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  border-radius: 25px;
+  padding: 18px 10px;
+}
+
+.form-container{
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  width: 80%;
+}
+
+.inputs-container {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.inputs-container  input {
+  padding: 10px;
+  border: 1px solid #c6e4ab;
+  border-radius: 5px;
+  background-color: #9adf5a;
+}
+
+.btn-registre {
+  border: none;
+  padding: 10px;
+  border-radius: 25px;
+  background-color: var(--pink-color);
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-registre:hover {
+  background-color: white;
+  color: var(--pink-color);
+}
+
+.error-msg{
+  color: rgb(153, 13, 13);
+  font-size: 12px;
+  font-weight: 800;
+}

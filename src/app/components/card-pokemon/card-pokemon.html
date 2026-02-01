@@ -1,0 +1,13 @@
+<div class=" m-4 md:m-0 flex justify-center shadow-md shadow-amber-800 p-2 hover:scale-105">
+  <a [routerLink]="pokeResult().name" >
+    <img
+      class="hover:scale-105 duration-200"
+      [ngSrc]="pokeResult().url | pokeImg "
+      [alt]="pokeResult().name"
+      width="96"
+      height="96"
+      [priority]="count() < 6"
+      >
+    <p class="text-center text-amber-100">{{ pokeResult().name | titlecase}}</p>
+  </a>
+</div>

@@ -1,0 +1,9 @@
+.btn-join {
+  background-color: var(--green-primary-color);
+  padding: 15px 20px;
+  text-decoration: none;
+  border-radius: 15px;
+  color: black;
+  font-weight: bold;
+  font-size: 16px;
+}

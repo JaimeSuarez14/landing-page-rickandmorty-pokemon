@@ -1,0 +1,19 @@
+<main>
+  <h1 class="text-center py-8 font-extrabold text-2xl text-yellow-300">Lista de Pokemones</h1>
+  <div>
+    @if(pokeList().isLoading()){
+      Cargando La Lista....
+    }@else if(pokeList().error()){
+      <p>Hubo un error al cargar la lista</p>
+      <button class="p-3 bg-amber-950 text-amber-50" (click)="cargarLista()">Reload</button>
+    }@else {
+      <div class="w-full sm:max-w-3xl sm:mx-auto grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 sm:justify-center sm:items-center md:gap-4 ">
+        @let listaPokemon = pokeList().value();
+
+        @for (result of listaPokemon?.results; track result.name) {
+          <app-card-pokemon [pokeResult]="result" />
+        }
+      </div>
+    }
+  </div>
+</main>
